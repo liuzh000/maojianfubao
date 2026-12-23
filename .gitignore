@@ -1,0 +1,7 @@
+dist/
+logs/
+settings.json
+__pycache__/
+*.pyc
+*.exe
+qa/story-timeline.json
